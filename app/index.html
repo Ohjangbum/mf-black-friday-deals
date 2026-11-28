@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealHawk — Real Black Friday &amp; Cyber Monday Deals, Checked Live</title>
+<meta name="description" content="A deal finder of real Black Friday and Cyber Monday 2026 deals. Every price was read at its store or in a deals source that names the store, and checked on 28 November 2026.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">DH</span>
+      <div>
+        <h1>DealHawk</h1>
+        <p class="tagline">Real Black Friday &amp; Cyber Monday deals — every price checked live.</p>
+      </div>
+    </div>
+    <p class="masthead-note">No fake discounts. No inflated “was” prices. Each deal shows where its price was read and when.</p>
+  </div>
+  <div class="stats" id="stats" aria-label="Deal summary"></div>
+</header>
+
+<main id="app" class="page">
+  <section class="controls" aria-label="Find a deal">
+    <label class="search-label" for="search">Search deals
+      <input id="search" type="search" placeholder="Try “AirPods”, “Dyson”, “TV”… " autocomplete="off">
+    </label>
+    <div class="control-row">
+      <label>Category
+        <select id="category" aria-label="Filter by category"></select>
+      </label>
+      <label>Store
+        <select id="store" aria-label="Filter by store"></select>
+      </label>
+      <label>Discount
+        <select id="discount" aria-label="Filter by discount">
+          <option value="0">Any discount</option>
+          <option value="25">25% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label>Sort by
+        <select id="sort" aria-label="Sort deals">
+          <option value="discount">Biggest discount</option>
+          <option value="verdict">Best verdict first</option>
+          <option value="price-low">Lowest sale price</option>
+          <option value="price-high">Highest sale price</option>
+          <option value="name">Product A–Z</option>
+        </select>
+      </label>
+    </div>
+    <div class="chips" id="chips" aria-label="Category shortcuts"></div>
+    <p class="result-count" id="result-count" aria-live="polite"></p>
+  </section>
+
+  <section id="view" aria-live="polite"></section>
+</main>
+
+<footer class="method">
+  <h2>How every deal was checked</h2>
+  <p>Each deal on this page was found and checked by the maker’s agent on <strong>28 November 2026</strong>: the sale price and the usual price were read at the store itself (Amazon, Best Buy, Walmart, The Home Depot, Lowe’s, Macy’s, Samsonite) or in a deals source that names the store (Popular Science, TechSpot, 9to5Toys, Hot Hardware), and the card says where and when. A deal is only listed if a real store or source showed that price when it was checked. Discounts are computed from the two prices shown. Prices can change after the check — the store’s page is the final word.</p>
+  <p class="method-fine">DealHawk is an independent deal finder. It is not affiliated with any store named here, and store names are used only to say where a deal was found. Links go to the store’s product page.</p>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
